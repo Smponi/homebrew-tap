@@ -22,6 +22,7 @@ cask "mauslos" do
   zap trash: [
     "~/Library/Caches/com.smponi.mauslos",
     "~/Library/HTTPStorages/com.smponi.mauslos",
+    "~/Library/HTTPStorages/com.smponi.mauslos.binarycookies",
     "~/Library/Preferences/com.smponi.mauslos.plist",
   ]
 end
